@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#3F436B">
+    <title>NEON PONG | Arcade Edition</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="game-container">
+        <canvas id="confettiCanvas"></canvas>
+        <header class="game-header">
+            <p class="eyebrow">RETRO ARCADE • TWO PLAYER</p>
+            <h1>NEON <span>PONG</span></h1>
+            <p class="subtitle">THE CLASSIC ARCADE CHALLENGE</p>
+        </header>
+
+        <section class="scoreboard">
+            <div class="player-score">
+                <span class="player-label">PLAYER 01</span>
+                <span id="score1" class="score">0</span>
+                <span class="player-control">W / S</span>
+            </div>
+
+            <div class="score-divider">:</div>
+
+            <div class="player-score">
+                <span class="player-label">PLAYER 02</span>
+                <span id="score2" class="score">0</span>
+                <span class="player-control">↑ / ↓</span>
+            </div>
+        </section>
+
+        <section class="canvas-wrapper">
+            <canvas id="pongCanvas" width="900" height="500">
+                Your browser does not support HTML Canvas.
+            </canvas>
+
+            <div id="overlay" class="overlay">
+                <div class="overlay-content">
+                    <p class="overlay-tag">READY PLAYER ONE?</p>
+                    <h2 id="overlayTitle">NEON PONG</h2>
+                    <p id="overlayMessage">
+                        First player to score 10 points wins!
+                    </p>
+                    <button id="playBtn" class="primary-btn">
+                        PLAY GAME <span>▶</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="game-controls">
+            <button id="pauseBtn" class="control-btn" disabled>
+                <span>Ⅱ</span> PAUSE
+            </button>
+
+            <button id="restartBtn" class="control-btn">
+                <span>↻</span> RESTART
+            </button>
+        </section>
+
+        <section class="instructions">
+            <div class="instruction-card">
+                <span class="key-icon">W</span>
+                <span class="key-icon">S</span>
+                <div>
+                    <strong>PLAYER 01</strong>
+                    <small>MOVE UP / DOWN</small>
+                </div>
+            </div>
+
+            <div class="instruction-card">
+                <span class="key-icon">↑</span>
+                <span class="key-icon">↓</span>
+                <div>
+                    <strong>PLAYER 02</strong>
+                    <small>MOVE UP / DOWN</small>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>INSERT COIN • CHALLENGE A FRIEND • HAVE FUN</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
